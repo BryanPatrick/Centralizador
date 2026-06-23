@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: 'Public Sans', sans-serif;
+
+  --color-brand-ink: #071014;
+  --color-brand-panel: #0d171d;
+  --color-brand-line: rgb(255 255 255 / 0.12);
+  --color-brand-cyan: #67e8f9;
+  --color-brand-emerald: #34d399;
+  --color-brand-magenta: #e879f9;
+
+  --radius-brand-sm: 0.375rem;
+  --radius-brand-md: 0.5rem;
+  --radius-brand-lg: 0.75rem;
+  --shadow-brand-glass: 0 24px 80px rgb(0 0 0 / 0.34);
+}
+
+:root {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background:
+    radial-gradient(circle at 78% 18%, rgb(103 232 249 / 0.18), transparent 30rem),
+    linear-gradient(135deg, #05080b 0%, #071014 42%, #0c1118 100%);
+  color: #f8fafc;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgb(103 232 249 / 0.28);
+  color: #ffffff;
+}
+
+.glass-surface {
+  border: 1px solid rgb(255 255 255 / 0.12);
+  background: linear-gradient(135deg, rgb(255 255 255 / 0.12), rgb(255 255 255 / 0.045));
+  box-shadow: var(--shadow-brand-glass);
+  backdrop-filter: blur(22px);
+}
